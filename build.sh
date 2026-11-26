@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
+export PYTHONDONTWRITEBYTECODE=1
 
 # 1. Paths and build parameters
 [[ $# == 1 ]] || { printf 'Usage: %s --vbmeta-16|--vbmeta-17\n' "$0" >&2; exit 2; }
